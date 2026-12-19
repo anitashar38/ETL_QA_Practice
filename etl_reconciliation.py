@@ -9,3 +9,4 @@ else:
     print("Source count:", source_count)
     print("Target count:", target_count)
     print("ETL QA validation completed")
+    print("ETL QA test completed successfully")
