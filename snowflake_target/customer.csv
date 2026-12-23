@@ -1,0 +1,4 @@
+CustomerID,CustomerName,Email,LoadDate
+501,Anita Sharma,anita@example.com,2026-12-23
+502,Rahul Mehta,rahul@example.com,2026-12-23
+503,,priya@example.com,2026-12-23

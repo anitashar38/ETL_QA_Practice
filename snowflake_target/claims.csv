@@ -1,0 +1,5 @@
+ClaimID,RecVersion,PolicyNumber,ClaimAmount,ClaimStatus,ClaimDescription,LoadDate
+1001,1,P101,5000.0,OPEN,flood damage,2026-12-23
+1002,1,P102,2500.0,CLOSED,theft,2026-12-23
+1002,1,P102,2500.0,CLOSED,theft,2026-12-23
+1005,1,P105,700.0,OPEN,new claim,2026-12-23

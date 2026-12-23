@@ -1,0 +1,55 @@
+{
+  "load_date": "2026-12-23",
+  "tables": {
+    "CLAIMS": {
+      "source_file": "sqlserver_source/claims.csv",
+      "target_file": "snowflake_target/claims.csv",
+      "keys": [
+        "ClaimID",
+        "RecVersion"
+      ],
+      "load_date_column": "LoadDate",
+      "mandatory_columns": [
+        "ClaimID",
+        "RecVersion",
+        "PolicyNumber"
+      ]
+    },
+    "POLICY": {
+      "source_file": "sqlserver_source/policy.csv",
+      "target_file": "snowflake_target/policy.csv",
+      "keys": [
+        "PolicyNumber"
+      ],
+      "load_date_column": "LoadDate",
+      "mandatory_columns": [
+        "PolicyNumber",
+        "CustomerID"
+      ]
+    },
+    "CUSTOMER": {
+      "source_file": "sqlserver_source/customer.csv",
+      "target_file": "snowflake_target/customer.csv",
+      "keys": [
+        "CustomerID"
+      ],
+      "load_date_column": "LoadDate",
+      "mandatory_columns": [
+        "CustomerID",
+        "CustomerName"
+      ]
+    },
+    "ADDRESS": {
+      "source_file": "sqlserver_source/address.csv",
+      "target_file": "snowflake_target/address.csv",
+      "keys": [
+        "AddressID"
+      ],
+      "load_date_column": "LoadDate",
+      "mandatory_columns": [
+        "AddressID",
+        "CustomerID"
+      ]
+    }
+  }
+}

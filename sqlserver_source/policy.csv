@@ -1,0 +1,5 @@
+PolicyNumber,CustomerID,PolicyStatus,LoadDate
+P101,501,active,23-12-2026
+P102,502,expired,23-12-2026
+P103,503,active,23-12-2026
+P104,504,active,22-12-2026
